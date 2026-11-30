@@ -20,21 +20,21 @@ Digital musculoskeletal (MSK) care platform that uses AI, computer vision, conne
 - FY2026 guidance (raised): Revenue $879–881M (50% growth at midpoint); non-GAAP operating income $266–268M (30% margin midpoint)
 
 ## Leadership Thinking
-- Vision: Use technology to scale and automate the delivery of care itself to achieve the triple aim (outcomes, experience, cost) at scale.
+- Vision: Use technology to scale and automate the delivery of care itself to achieve the triple aim (outcomes, experience, cost) at scale. Explicit (HLTH 2026): “We will not bring healthcare costs under control until we start automating care delivery itself.” Healthcare too manual; technology should automate the service itself as in other industries. Demonstrated with PT (~95% of clinician hours automated).
 - Member-first principle embedded in design and decisions.
 - Product is never finished; stubborn on vision, flexible on execution.
 - Hardware + software both essential for true automation.
-- Expand platform into adjacencies via existing channels rather than standalone builds. First-mover preferred partner status aids this.
+- Expand platform into adjacencies via existing channels rather than standalone builds. First-mover preferred partner status aids this. Migraine launched ~6 months prior to HLTH (now >800 clients); GI via acquisition (customer base +40% since Aug announcement). Holistic because conditions co-occur (~50% GI with MSK; ~70% migraine with GI/IBS). Expect continued expansion to increasingly holistic provider.
 - Complementary founder skills; emphasis on clear writing and pace-setting leadership.
 - Explicit: Core MSK growing robustly and expected to remain largest for years; automation closes care gap.
 
 ## Stated vs Revealed
-Stated automation and triple-aim focus match revealed high margins, strong FCF conversion, yield improvements from engagement, client growth, billings growth, and guidance raises. Multi-condition expansion is early but commercially path-aligned with existing relationships (multi-product access for millions of lives).
+Stated automation and triple-aim focus match revealed high margins, strong FCF conversion, yield improvements from engagement, client growth, billings growth, and guidance raises. Multi-condition expansion is early but commercially path-aligned with existing relationships (multi-product access for millions of lives; ~900+ clients with more than one program).
 
 ## Lessons
-Channel-aligned distribution combined with care automation can produce durable high-margin growth and free cash flow in digital health. Outcomes and cost signals matter more than pure access. Platform leverage from existing trust is more efficient than pure category expansion.
+Channel-aligned distribution combined with care automation can produce durable high-margin growth and free cash flow in digital health. Outcomes and cost signals matter more than pure access. Platform leverage from existing trust is more efficient than pure category expansion. Automating delivery itself creates operating leverage distinct from pure access models.
 
 ## Sources
-Official Q3 2026 earnings release (2 Nov 2026), 8-K materials, Form 10-Q, earnings call transcript insights (Perez remarks), prior 10-K/10-Q, CEO interviews and talks (CNBC, Morgan Stanley, HLTH), company IR.
+Official Q3 2026 earnings release (2 Nov 2026), 8-K materials, Form 10-Q, earnings call transcript insights (Perez remarks), prior 10-K/10-Q, CEO interviews and talks (CNBC, Morgan Stanley, HLTH 2026 Yahoo/NYSE), company IR.
 
-Last updated: 2026-11-20
+Last updated: 2026-11-30
