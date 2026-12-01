@@ -1,6 +1,6 @@
 # Strategic Implications for Intima
 
-## From research cycles (updated 2026-11-30)
+## From research cycles (updated 2026-12-01)
 
 Doctor-led and clinic-distributed models appear structurally advantaged in trust-sensitive health categories relative to pure DTC consumer platforms.
 
@@ -22,7 +22,7 @@ Hims & Hers Q3 2026 analysis (revenue $890.4M +49%, sequential subscriber declin
 
 INVO Fertility Q3 2026 analysis (clinic revenue +28%, clinic-level Adjusted EBITDA positive for seventh consecutive quarter, overall continuing losses, cash $3.7M, explicit going-concern warning) and CEO framing of acquiring established practices while preserving local relationships further illustrate the unit-economics potential of clinic networks in reproductive health alongside the capital intensity and scale requirements for overhead absorption. Under-capitalised pure clinic operators face financing and dilution risk even with positive practice-level economics. Reinforces advantages of specialist/clinic-embedded models that start with existing clinical trust, while highlighting the need for adequate capital or partnership scale.
 
-Nov 23 2026 GrowthOS partnership: INVO selected AI-powered HIPAA-compliant patient engagement platform (Cima) for deployment across its four-clinic network to connect inquiries, follow-up, scheduling and reporting. CEO Shum frames it as practical infrastructure for faster responses, easier scheduling and consistent follow-up that serves more patients while preserving personal attention and physician-led care. Illustrates demand for shared digital tools that address front-end leakage and improve operating repeatability inside specialized clinic networks without displacing clinical judgment. Reinforces advantages of tools that amplify existing clinic/specialist trust over pure consumer acquisition models.
+Nov 23 2026 GrowthOS partnership: INVO selected AI-powered HIPAA-compliant patient engagement platform (Cima) for deployment across its four-clinic network to connect inquiries, follow-up, scheduling and reporting. CEO Shum frames it as practical infrastructure for faster responses, easier scheduling and consistent follow-up that serves more patients while preserving personal attention and physician-led care. Illustrates demand for shared digital tools that address front-end leakage and improve operating repeatability inside specialized clinic networks without displacing clinical judgment. Reinforces advantages of tools that amplify existing clinic/specialist trust over pure consumer acquisition models. Deepened 1 Dec 2026: clinic-level positive economics coexist with company-level capital constraints; AI engagement is a revealed investment in conversion while stated strategy emphasises local relationship preservation.
 
 Key questions for validation:
 - Retention of doctor-referred users (D30 and beyond)
