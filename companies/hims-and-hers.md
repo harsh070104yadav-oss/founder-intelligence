@@ -12,6 +12,7 @@ Consumer-first health and wellness platform combining telehealth and pharmacy fu
 - Capital allocation framework: short marketing payback, invest in capacity/technology/personalization/international/diagnostics. Strong cash generation supports concurrent investments. High bar into 2027.
 - 2030 targets: ≥$6.5B revenue, ≥$1.3B adjusted EBITDA (aspirational).
 - Pragmatic adaptation: seamless branded GLP-1 access (Novo, Lilly) with non-compounding commitments for those products, while expanding proprietary specialties (peptides, TRT).
+- Deepened 4 Dec 2026: stated focus on owning the customer relationship and everyday platform matches revealed revenue acceleration and international scaling; sequential subscriber decline and margin compression reveal costs of deliberate pacing and mix shift.
 
 ## Latest Financial Context (through Q3 2026)
 
@@ -22,6 +23,8 @@ Consumer-first health and wellness platform combining telehealth and pharmacy fu
 - 6 Nov 2026: Official joint announcement with Eli Lilly for seamless self-pay access to Zepbound and Foundayo on platform (non-compounding commitment).
 - International expected toward $1B run-rate in 2027.
 
-See daily/2026-11-10.md for Q3 deep analysis and leadership on deliberate pacing. Prior analysis in daily/2026-11-09.md (Lilly partnership).
+See daily/2026-11-10.md for Q3 deep analysis and leadership on deliberate pacing. Prior analysis in daily/2026-11-09.md (Lilly partnership). Deepened 2026-12-04 on relationship ownership vs revealed volatility.
 
 Primary sources: Company IR, shareholder letters, earnings call transcripts and releases, 10-K/10-Q, official newsroom announcements.
+
+Last updated: 2026-12-04
