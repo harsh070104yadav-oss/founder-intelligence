@@ -10,8 +10,9 @@ Fertility and family-building benefits management company. Employer-channel dist
 - Explicit recent framing (Q3 2026 release): selling-season success affirms the critical importance of these benefits to employers facing medical-cost inflation; uniquely positioned to bend the cost curve.
 - Expanding into smaller employers (Progyny Select) and adjacent needs (menopause, midlife, pregnancy, parenting).
 - Deepened 3 Dec 2026: stated focus on equitable high-quality care and cost control matches revealed near-100% retention, record 1.3M new covered lives, guidance raises, and cash returns.
+- Deepened 6 Dec 2026: capital allocation balances growth investments with buybacks; COO framing of specialty care around complexity, outcomes, specialization, and value with transparent shared accountability. Revealed high retention and selling-season success match stated cost-curve bending via published outcomes and client reporting.
 
-## Latest Financial Context (updated 2026-11-05; deepened 2026-12-03)
+## Latest Financial Context (updated 2026-11-05; deepened 2026-12-03 and 2026-12-06)
 
 - Q3 2026 revenue $341.3 million (+8.9% YoY). Gross margin 24.5%. Adjusted EBITDA $58.4 million (17.1% margin). Net income $26.3 million.
 - Record selling season: 1.3 million new covered lives, >85 new clients, near-100% retention for 2027.
@@ -21,4 +22,4 @@ Fertility and family-building benefits management company. Employer-channel dist
 
 Primary sources: Company earnings releases (including Q3 2026), IR materials, CEO commentary and interviews.
 
-Last updated: 2026-12-03
+Last updated: 2026-12-06
