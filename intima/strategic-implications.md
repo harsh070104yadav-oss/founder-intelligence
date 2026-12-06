@@ -1,6 +1,6 @@
 # Strategic Implications for Intima
 
-## From research cycles (updated 2026-12-04)
+## From research cycles (updated 2026-12-06)
 
 Doctor-led and clinic-distributed models appear structurally advantaged in trust-sensitive health categories relative to pure DTC consumer platforms.
 
@@ -10,7 +10,7 @@ Apollo analysis reinforces that owned or tightly integrated clinical trust layer
 
 GoodRx analysis (Form 10-Q filed 24 Nov 2026 with restatements of Q1/Q2 on Pharma Direct ASC 606 understatement due to control overrides by former senior finance, material weaknesses, mix shift to >50% from Pharma Direct + subscriptions, raised guidance, strong cash, expected 2027 regression on unit economics) further illustrates the control, recognition, and data-use risks of pure consumer-intermediation platforms even when directional strategy (mix-shift to more durable channels) is sound and progress is revealed in the numbers. Remediation is underway; credibility depends on it. Nasdaq non-compliance notice addressed by the filing.
 
-Progyny Q3 2026 results (record 1.3 million new covered lives, near-100% retention, leadership framing around cost-trend control) further demonstrate the durability of embedding inside trusted employer or specialist channels that can prove measurable value. Deepened 21 Nov on Anevski’s mission focus on published outcomes and client reporting as the mechanism to bend the cost curve; revealed via retention and guidance raises. Reinforces advantages for specialist-embedded models in reproductive health. Deepened 3 Dec 2026: explicit vision of addressing scale of problem (1 in 6) via published validated outcomes and client-level total cost of care reporting; expansion into smaller employers and adjacents; revealed high retention and selling-season success matches stated cost-curve bending strategy.
+Progyny Q3 2026 results (record 1.3 million new covered lives, near-100% retention, leadership framing around cost-trend control) further demonstrate the durability of embedding inside trusted employer or specialist channels that can prove measurable value. Deepened 21 Nov on Anevski’s mission focus on published outcomes and client reporting as the mechanism to bend the cost curve; revealed via retention and guidance raises. Reinforces advantages for specialist-embedded models in reproductive health. Deepened 3 Dec 2026: explicit vision of addressing scale of problem (1 in 6) via published validated outcomes and client-level total cost of care reporting; expansion into smaller employers and adjacents; revealed high retention and selling-season success matches stated cost-curve bending strategy. Deepened 6 Dec 2026: capital allocation balances growth with buybacks; COO framing of specialty care (complexity, outcomes, specialization, value) with transparent shared accountability. Contrasts with pure consumer volatility.
 
 Teladoc Q3 2026 BetterHelp analysis (insurance ramp to ~$140M annualised / 36% new U.S. users, accepting cash-pay pressure and advertising pullback) illustrates the challenges of pure consumer cash-pay models post-peak and the mechanics of pivoting toward reimbursement/embedding for durability. Reinforces advantages of specialist/clinic-referral distribution that starts with existing trust rather than pure acquisition or later insurance shifts.
 
