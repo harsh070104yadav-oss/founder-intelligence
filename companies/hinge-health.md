@@ -37,4 +37,4 @@ Channel-aligned distribution combined with care automation can produce durable h
 ## Sources
 Official Q3 2026 earnings release (2 Nov 2026), 8-K materials, Form 10-Q, earnings call transcript insights (Perez remarks), prior 10-K/10-Q, CEO interviews and talks (CNBC, Morgan Stanley, HLTH 2026 Yahoo/NYSE), company IR.
 
-Last updated: 2026-11-30
+Last updated: 2026-12-07
