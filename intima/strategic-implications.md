@@ -1,12 +1,15 @@
 # Strategic Implications for Intima
 
-## From research cycles (updated 2026-12-09)
+## From research cycles (updated 2026-12-10)
 
 Doctor-led and clinic-distributed models appear structurally advantaged in trust-sensitive health categories relative to pure DTC consumer platforms.
 
 Intima's approach of working through gynaecologists, urologists, sexologists and IVF centres aligns with observed success patterns in outcomes-focused networks (Progyny) and brand-trust physical systems (Apollo Hospitals).
 
-[Full prior content retained with addition of 9 Dec deepening note on INVO clinic-network positive practice economics, capital constraints, and layered engagement tools on local trust.]
+[Full prior content retained with addition of 10 Dec deepening note on Hinge Health care automation and channel-aligned expansion.]
+
+## Pulse update 2026-12-10
+Research cycle completed: no new major Tier 1 documents. Deepened Hinge Health using Q3 2026 primary (revenue +52%, non-GAAP OM 33%, FCF 48% margin, guidance raised) and Tier 3 leadership (HLTH 2026: “will not bring costs under control until automating care delivery itself”; Morgan Stanley). Holistic expansion via existing channels due to co-occurrence. Contrasts with pure consumer volatility. Implications for Intima: channel/specialist-embedded measurable automation or outcome signals advantaged. Repository public. All actions consolidated for pulse dashboard.
 
 ## Pulse update 2026-12-09
 Research cycle completed: new Tier 1 INVO Fertility investor presentation (posted 7 Dec, 8-K 8 Dec) covering operations, performance, and industry conditions. Deepened INVO Q3 2026 on clinic-level positive Adjusted EBITDA (seventh consecutive quarter), consolidated losses and going-concern, leadership on acquiring profitable practices while preserving local relationships, and layered tools (GrowthOS AI engagement, time-lapse diffusion, PatientFi). Contrasts with pure consumer volatility. Implications for Intima: clinic/specialist-embedded measurable engagement signals advantaged. Repository public. All actions consolidated for pulse dashboard.
