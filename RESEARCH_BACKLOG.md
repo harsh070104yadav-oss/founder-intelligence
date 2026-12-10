@@ -8,8 +8,8 @@
 - GoodRx (Q3 10-Q filed 24 Nov 2026 with restatements of Q1/Q2 on Pharma Direct ASC 606; material weaknesses, mix-shift progress, raised guidance; leadership on durability deepened 25 Nov; Nasdaq non-compliance notice addressed by filing)
 - Organon (Q3 2026 deepened 19 Nov: women’s health leadership as access/continuum lever, Sun Pharma acquisition dynamics, revealed strategic exit)
 - Bootstrapped or failed consumer health companies
-- Hinge Health (HNGE) — digital MSK automation platform, employer/plan distribution (Q3 2026 analysed 8 Nov)
-- INVO Fertility (IVF) — micro-cap fertility clinic operator and INVOcell device; clinic-level economics, acquisition strategy, capital constraints and going concern (Q3 2026 deepened 24 Nov; GrowthOS AI patient engagement partnership for clinic network conversion/efficiency deepened 28 Nov)
+- Hinge Health (HNGE) — digital MSK automation platform, employer/plan distribution (Q3 2026 analysed 8 Nov; leadership on care automation and channel leverage deepened 10 Dec: HLTH/Morgan Stanley tied to high-margin FCF)
+- INVO Fertility (IVF) — micro-cap fertility clinic operator and INVOcell device; clinic-level economics, acquisition strategy, capital constraints and going concern (Q3 2026 deepened 24 Nov; GrowthOS AI patient engagement partnership for clinic network conversion/efficiency deepened 28 Nov; investor presentation 7 Dec analysed 9 Dec)
 
 ## Industries
 - Femtech and reproductive health
