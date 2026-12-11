@@ -1,7 +1,7 @@
 # Research Backlog
 
 ## Priority Companies
-- Hims & Hers (HIMS) — consumer health platform, subscription, international expansion (Lilly partnership analysed 9 Nov; Q3 results after close 9 Nov; leadership on customer relationship deepened 22 Nov and 4 Dec: deliberate pacing, sequential subscriber dip, margin mix)
+- Hims & Hers (HIMS) — consumer health platform, subscription, international expansion (Lilly partnership analysed 9 Nov; Q3 results after close 9 Nov; leadership on customer relationship deepened 22 Nov, 4 Dec, and 11 Dec: multiplier model, deliberate pacing, sequential subscriber dip, margin mix, explicit trade of near-term growth for multi-year positioning)
 - Progyny (PGNY) — fertility benefits, employer distribution, outcomes-based (Q3 2026 analysed 5 Nov; leadership and model deepened 17 Nov, 3 Dec, and 6 Dec: outcomes embedding, published results, cost-curve bending, capital allocation with buybacks)
 - Apollo Hospitals — integrated hospital + pharmacy + digital in India (Q2 FY27 deepened 14 Nov: capacity economics, demerger, leadership capital allocation; Cloudnine fertility/maternity combination closed early Nov 2026, analysed 26 Nov)
 - Teladoc — pure virtual care post-COVID normalisation and BetterHelp pivot (Q3 2026 deepened 18 Nov: insurance ramp, leadership execution focus, stated vs revealed)
