@@ -13,6 +13,7 @@ Consumer-first health and wellness platform combining telehealth and pharmacy fu
 - 2030 targets: ≥$6.5B revenue, ≥$1.3B adjusted EBITDA (aspirational).
 - Pragmatic adaptation: seamless branded GLP-1 access (Novo, Lilly) with non-compounding commitments for those products, while expanding proprietary specialties (peptides, TRT).
 - Deepened 4 Dec 2026: stated focus on owning the customer relationship and everyday platform matches revealed revenue acceleration and international scaling; sequential subscriber decline and margin compression reveal costs of deliberate pacing and mix shift.
+- Deepened 11 Dec 2026 (Q3 call): Explicit multiplier model (own brands + platform + >1M sq ft infrastructure + AI connecting into continuous thread) so specialty improvements and efficiencies compound across the relationship and can be returned to customers. Metabolic as foundation/entry point. Three commitments (win metabolic US/global, lead major markets, category expansion). Explicit trade: choices trade near-term subscriber growth for stronger multi-year position (“that is a trade we will make every time”) ahead of fuller Lilly/Novo assortment, multi-month options, international brand consolidation, and new specialties. AI-native driving engagement/adherence. Stated matches revealed acceleration + intentional sequential dip; margin/EBITDA guidance reveal costs.
 
 ## Latest Financial Context (through Q3 2026)
 
@@ -23,8 +24,8 @@ Consumer-first health and wellness platform combining telehealth and pharmacy fu
 - 6 Nov 2026: Official joint announcement with Eli Lilly for seamless self-pay access to Zepbound and Foundayo on platform (non-compounding commitment).
 - International expected toward $1B run-rate in 2027.
 
-See daily/2026-11-10.md for Q3 deep analysis and leadership on deliberate pacing. Prior analysis in daily/2026-11-09.md (Lilly partnership). Deepened 2026-12-04 on relationship ownership vs revealed volatility.
+See daily/2026-11-10.md for Q3 deep analysis and leadership on deliberate pacing. Prior analysis in daily/2026-11-09.md (Lilly partnership). Deepened 2026-12-04 on relationship ownership vs revealed volatility. Further deepened 2026-12-11 on multiplier model and explicit growth trade from Q3 call.
 
 Primary sources: Company IR, shareholder letters, earnings call transcripts and releases, 10-K/10-Q, official newsroom announcements.
 
-Last updated: 2026-12-04
+Last updated: 2026-12-11
