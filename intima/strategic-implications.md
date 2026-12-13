@@ -1,12 +1,15 @@
 # Strategic Implications for Intima
 
-## From research cycles (updated 2026-12-12)
+## From research cycles (updated 2026-12-13)
 
 Doctor-led and clinic-distributed models appear structurally advantaged in trust-sensitive health categories relative to pure DTC consumer platforms.
 
 Intima's approach of working through gynaecologists, urologists, sexologists and IVF centres aligns with observed success patterns in outcomes-focused networks (Progyny) and brand-trust physical systems (Apollo Hospitals).
 
-[Full prior content retained with addition of 12 Dec deepening note on Hinge Health care automation mechanism and channel-aligned high-margin FCF.]
+[Full prior content retained with addition of 13 Dec pulse update on Organon acquisition completion.]
+
+## Pulse update 2026-12-13
+Research cycle completed: major new Tier 1 event — Sun Pharma completed all-cash acquisition of Organon on 11 Dec 2026 ($14.00/share; ~$11.75B enterprise value). Confirmed via Organon 8-K and official press releases. Organon now wholly owned subsidiary; delisting underway. Leadership (Shanghvi: complementary skills in service of patients; Ganorkar: disciplined integration and business continuity). Women’s health portfolio continuity under new ownership unproven; debt and integration are material risks. No other major new Tier 1 for backlog companies. Implications for Intima: channel/specialist-embedded measurable signals remain advantaged relative to pure product ownership transitions or pure consumer models. Repository confirmed public. All research actions and consolidations conveyed for pulse dashboard.
 
 ## Pulse update 2026-12-12
 Research cycle completed: no new major Tier 1 documents. Deepened Hinge Health using Q3 2026 primary (revenue +52% to $235M, non-GAAP OM 33%, FCF 48% margin, guidance raised to $879-881M) and Tier 3 leadership (HLTH 2026: “will not bring costs under control until automating care delivery itself”; Morgan Stanley). Channel-aligned automation produces durable operating leverage. Contrasts with pure consumer volatility (Hims). Implications for Intima: channel/specialist-embedded measurable automation or outcome signals advantaged. Repository public. All actions consolidated for pulse dashboard.
