@@ -10,6 +10,7 @@
 - Bootstrapped or failed consumer health companies
 - Hinge Health (HNGE) — digital MSK automation platform, employer/plan distribution (Q3 2026 analysed 8 Nov; leadership on care automation and channel leverage deepened 10 Dec: HLTH/Morgan Stanley tied to high-margin FCF)
 - INVO Fertility (IVF) — micro-cap fertility clinic operator and INVOcell device; clinic-level economics, acquisition strategy, capital constraints and going concern (Q3 2026 deepened 24 Nov; GrowthOS AI patient engagement partnership for clinic network conversion/efficiency deepened 28 Nov; investor presentation 7 Dec analysed 9 Dec)
+- Maven Clinic — employer/plan-distributed virtual clinic for women/families; AI guidance (Maeve) with clinical handoffs for fertility/maternity (official 8 Dec 2026 press release on Maeve expansion + hypertension; leadership deepened 15 Dec: Ryder on AI-to-clinical interventions, keeping healthcare human)
 
 ## Industries
 - Femtech and reproductive health
@@ -22,6 +23,7 @@
 - Unit economics of telehealth + pharmacy
 - Automation of care delivery vs pure access models
 - Shared technology layers on specialized clinic networks
+- AI navigation with clinical handoffs in channel models
 
 ## Leadership & Management Thinking
 For every significant company, extract:

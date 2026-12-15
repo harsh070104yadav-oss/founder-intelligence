@@ -1,12 +1,15 @@
 # Strategic Implications for Intima
 
-## From research cycles (updated 2026-12-13)
+## From research cycles (updated 2026-12-15)
 
 Doctor-led and clinic-distributed models appear structurally advantaged in trust-sensitive health categories relative to pure DTC consumer platforms.
 
 Intima's approach of working through gynaecologists, urologists, sexologists and IVF centres aligns with observed success patterns in outcomes-focused networks (Progyny) and brand-trust physical systems (Apollo Hospitals).
 
-[Full prior content retained with addition of 13 Dec pulse update on Organon acquisition completion.]
+[Full prior content retained with addition of 15 Dec pulse update on Maven Clinic AI+clinical handoffs.]
+
+## Pulse update 2026-12-15
+Research cycle completed: no major new Tier 1 documents for backlog companies. Deepened Maven Clinic (private) using official 8 Dec 2026 press release on Maeve AI fertility expansion (Jan 2027) + hypertension program, and Tier 3 leadership (Kate Ryder at Fortune Brainstorm AI and CNBC Changemakers: turn AI conversations into clinical interventions while keeping healthcare human; hallucination fears overstated relative to existing gaps). Channel-aligned AI guidance with clinical handoffs produces engagement/outcome signals with lower pure-consumer intensity. Contrasts with pure consumer volatility (Hims) and clinic capital constraints (INVO). Implications for Intima: channel/specialist-embedded measurable navigation or outcome signals remain advantaged. Repository confirmed public. All research actions and consolidations conveyed for pulse dashboard.
 
 ## Pulse update 2026-12-13
 Research cycle completed: major new Tier 1 event — Sun Pharma completed all-cash acquisition of Organon on 11 Dec 2026 ($14.00/share; ~$11.75B enterprise value). Confirmed via Organon 8-K and official press releases. Organon now wholly owned subsidiary; delisting underway. Leadership (Shanghvi: complementary skills in service of patients; Ganorkar: disciplined integration and business continuity). Women’s health portfolio continuity under new ownership unproven; debt and integration are material risks. No other major new Tier 1 for backlog companies. Implications for Intima: channel/specialist-embedded measurable signals remain advantaged relative to pure product ownership transitions or pure consumer models. Repository confirmed public. All research actions and consolidations conveyed for pulse dashboard.
