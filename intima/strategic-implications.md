@@ -1,12 +1,15 @@
 # Strategic Implications for Intima
 
-## From research cycles (updated 2026-12-15)
+## From research cycles (updated 2026-12-17)
 
 Doctor-led and clinic-distributed models appear structurally advantaged in trust-sensitive health categories relative to pure DTC consumer platforms.
 
 Intima's approach of working through gynaecologists, urologists, sexologists and IVF centres aligns with observed success patterns in outcomes-focused networks (Progyny) and brand-trust physical systems (Apollo Hospitals).
 
-[Full prior content retained with addition of 15 Dec pulse update on Maven Clinic AI+clinical handoffs.]
+[Full prior content retained with addition of 17 Dec pulse update on Teladoc insurance pivot.]
+
+## Pulse update 2026-12-17
+Research cycle completed: no major new Tier 1 documents for backlog companies. Deepened Teladoc Health using Q3 2026 primary (revenue $605.1M -3% YoY, Adj. EBITDA $79.4M +14%, BetterHelp insurance $32.1M / ~$140M annualised, advertising -27%) and Tier 3 leadership (Chuck Divita: 2026 “execution year”; insurance takes affordability off the table for therapy focus; AI supports not replaces clinicians; M&A as accelerator). Insurance embedding produces durability and margin signals with lower pure cash-pay intensity. Contrasts with pure consumer volatility (Hims) and channel automation (Hinge). Implications for Intima: channel/specialist/insurance-embedded measurable signals remain advantaged. Repository confirmed public. All research actions and consolidations conveyed for pulse dashboard.
 
 ## Pulse update 2026-12-15
 Research cycle completed: no major new Tier 1 documents for backlog companies. Deepened Maven Clinic (private) using official 8 Dec 2026 press release on Maeve AI fertility expansion (Jan 2027) + hypertension program, and Tier 3 leadership (Kate Ryder at Fortune Brainstorm AI and CNBC Changemakers: turn AI conversations into clinical interventions while keeping healthcare human; hallucination fears overstated relative to existing gaps). Channel-aligned AI guidance with clinical handoffs produces engagement/outcome signals with lower pure-consumer intensity. Contrasts with pure consumer volatility (Hims) and clinic capital constraints (INVO). Implications for Intima: channel/specialist-embedded measurable navigation or outcome signals remain advantaged. Repository confirmed public. All research actions and consolidations conveyed for pulse dashboard.
