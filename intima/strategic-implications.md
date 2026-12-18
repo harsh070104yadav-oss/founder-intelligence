@@ -1,12 +1,15 @@
 # Strategic Implications for Intima
 
-## From research cycles (updated 2026-12-17)
+## From research cycles (updated 2026-12-18)
 
 Doctor-led and clinic-distributed models appear structurally advantaged in trust-sensitive health categories relative to pure DTC consumer platforms.
 
 Intima's approach of working through gynaecologists, urologists, sexologists and IVF centres aligns with observed success patterns in outcomes-focused networks (Progyny) and brand-trust physical systems (Apollo Hospitals).
 
-[Full prior content retained with addition of 17 Dec pulse update on Teladoc insurance pivot.]
+[Full prior content retained with addition of 18 Dec pulse update on INVO capital allocation.]
+
+## Pulse update 2026-12-18
+Research cycle completed: new Tier 1 INVO Fertility Form 8-K (17 Dec 2026) authorizing optional share repurchase program of up to $500,000 common stock. Deepened using 8-K/press release (CEO Steve Shum: inflection after refocus; shares significantly undervalued vs market cap <$2M; measured buyback as disciplined capital use that benefits long-term shareholders; weigh against continued clinic investments and profitable-practice acquisitions while preserving cash) plus prior Q3 2026 primary (clinic revenue +28%, Clinic-Level Adj. EBITDA positive seventh consecutive quarter, cash $3.7M, equity $18M). Clinic-network embedding produces practice-level positivity with capital constraints at consolidated level. Contrasts with pure consumer volatility (Hims) and channel automation (Hinge). Implications for Intima: channel/specialist/clinic-embedded measurable signals remain advantaged; measured capital allocation relevant for partners. Repository confirmed public. All research actions and consolidations conveyed for pulse dashboard.
 
 ## Pulse update 2026-12-17
 Research cycle completed: no major new Tier 1 documents for backlog companies. Deepened Teladoc Health using Q3 2026 primary (revenue $605.1M -3% YoY, Adj. EBITDA $79.4M +14%, BetterHelp insurance $32.1M / ~$140M annualised, advertising -27%) and Tier 3 leadership (Chuck Divita: 2026 “execution year”; insurance takes affordability off the table for therapy focus; AI supports not replaces clinicians; M&A as accelerator). Insurance embedding produces durability and margin signals with lower pure cash-pay intensity. Contrasts with pure consumer volatility (Hims) and channel automation (Hinge). Implications for Intima: channel/specialist/insurance-embedded measurable signals remain advantaged. Repository confirmed public. All research actions and consolidations conveyed for pulse dashboard.
