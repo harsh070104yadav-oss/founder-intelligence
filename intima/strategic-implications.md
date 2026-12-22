@@ -1,12 +1,15 @@
 # Strategic Implications for Intima
 
-## From research cycles (updated 2026-12-18)
+## From research cycles (updated 2026-12-22)
 
 Doctor-led and clinic-distributed models appear structurally advantaged in trust-sensitive health categories relative to pure DTC consumer platforms.
 
 Intima's approach of working through gynaecologists, urologists, sexologists and IVF centres aligns with observed success patterns in outcomes-focused networks (Progyny) and brand-trust physical systems (Apollo Hospitals).
 
-[Full prior content retained with addition of 18 Dec pulse update on INVO capital allocation.]
+[Full prior content retained with addition of 22 Dec pulse update on GoodRx mix-shift and controls.]
+
+## Pulse update 2026-12-22
+Research cycle completed: no major new Tier 1 documents for backlog companies. Deepened GoodRx using Q3 2026 primary (Form 10-Q 24 Nov, 8-K, amended filings: revenue $218.4M +11%, Pharma Direct +93% to $83.6M, subscriptions +41%, Rx transactions –20%; restatement of Q1/Q2 Pharma Direct under ASC 606 +~$29.8M combined; material ICFR weaknesses from senior override; raised FY guidance $844–850M revenue / $280–286M Adj. EBITDA; 2027 growth unlikely on GLP-1 unit economics). Leadership (Wendy Barnes: deliberate mix-shift trade for higher-LTV durability; capital priorities invest/debt/buybacks/aligned M&A). Mix-shift improves revenue composition (>50% growth engines) with control lag and 2027 caution. Contrasts with pure consumer volatility (Hims) and channel automation/outcomes (Hinge/Progyny). Implications for Intima: channel/specialist/clinic-embedded measurable signals remain advantaged relative to pure intermediation transitions. Repository confirmed public. All research actions and consolidations conveyed for pulse dashboard.
 
 ## Pulse update 2026-12-18
 Research cycle completed: new Tier 1 INVO Fertility Form 8-K (17 Dec 2026) authorizing optional share repurchase program of up to $500,000 common stock. Deepened using 8-K/press release (CEO Steve Shum: inflection after refocus; shares significantly undervalued vs market cap <$2M; measured buyback as disciplined capital use that benefits long-term shareholders; weigh against continued clinic investments and profitable-practice acquisitions while preserving cash) plus prior Q3 2026 primary (clinic revenue +28%, Clinic-Level Adj. EBITDA positive seventh consecutive quarter, cash $3.7M, equity $18M). Clinic-network embedding produces practice-level positivity with capital constraints at consolidated level. Contrasts with pure consumer volatility (Hims) and channel automation (Hinge). Implications for Intima: channel/specialist/clinic-embedded measurable signals remain advantaged; measured capital allocation relevant for partners. Repository confirmed public. All research actions and consolidations conveyed for pulse dashboard.
