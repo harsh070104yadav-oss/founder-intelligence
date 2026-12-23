@@ -1,12 +1,15 @@
 # Strategic Implications for Intima
 
-## From research cycles (updated 2026-12-22)
+## From research cycles (updated 2026-12-23)
 
 Doctor-led and clinic-distributed models appear structurally advantaged in trust-sensitive health categories relative to pure DTC consumer platforms.
 
 Intima's approach of working through gynaecologists, urologists, sexologists and IVF centres aligns with observed success patterns in outcomes-focused networks (Progyny) and brand-trust physical systems (Apollo Hospitals).
 
-[Full prior content retained with addition of 22 Dec pulse update on GoodRx mix-shift and controls.]
+[Full prior content retained with addition of 23 Dec pulse update on Current Health infrastructure embedding and Cosmos recurring conversion under capital constraints.]
+
+## Pulse update 2026-12-23
+Research cycle completed: no major new Tier 1 documents for core backlog companies. Deepened Current Health (official 14 Dec 2026 raise announcement + founder statements: $17M growth round post-reacquisition from Best Buy; 10x advanced therapy episodes in 12 months to >1,500; >$1B therapy moved outpatient; AI + wearable + 24/7 clinical for CAR-T/bispecifics toxicity prediction and coordination). Leadership (McGhee: next revolution is drug delivery not just discovery; buyback for infrastructure ambition so zip code never limits access; capital for whole-episode products). Updated Cosmos with 18 Dec preliminary unaudited U.S. e-commerce ($5.31M sales Oct–Dec 18, 76% subscriptions, 22.6k active, >$30M annualized not forecast) in context of prior Q3 10-Q going-concern and low cash. Infrastructure embedding into high-value pathways and recurring conversion via vertical integration improve durability signals with lower pure-acquisition intensity, but capital/safety/scale remain gating. Contrasts with pure consumer volatility (Hims) and pure clinic constraints (INVO). Implications for Intima: channel/specialist/clinic-embedded measurable signals remain advantaged relative to pure intermediation or pure ownership. Repository confirmed public. All research actions and consolidations conveyed for pulse dashboard.
 
 ## Pulse update 2026-12-22
 Research cycle completed: no major new Tier 1 documents for backlog companies. Deepened GoodRx using Q3 2026 primary (Form 10-Q 24 Nov, 8-K, amended filings: revenue $218.4M +11%, Pharma Direct +93% to $83.6M, subscriptions +41%, Rx transactions –20%; restatement of Q1/Q2 Pharma Direct under ASC 606 +~$29.8M combined; material ICFR weaknesses from senior override; raised FY guidance $844–850M revenue / $280–286M Adj. EBITDA; 2027 growth unlikely on GLP-1 unit economics). Leadership (Wendy Barnes: deliberate mix-shift trade for higher-LTV durability; capital priorities invest/debt/buybacks/aligned M&A). Mix-shift improves revenue composition (>50% growth engines) with control lag and 2027 caution. Contrasts with pure consumer volatility (Hims) and channel automation/outcomes (Hinge/Progyny). Implications for Intima: channel/specialist/clinic-embedded measurable signals remain advantaged relative to pure intermediation transitions. Repository confirmed public. All research actions and consolidations conveyed for pulse dashboard.

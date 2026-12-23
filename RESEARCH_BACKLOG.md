@@ -5,18 +5,20 @@
 - Progyny (PGNY) — fertility benefits, employer distribution, outcomes-based (Q3 2026 analysed 5 Nov; leadership and model deepened 17 Nov, 3 Dec, and 6 Dec: outcomes embedding, published results, cost-curve bending, capital allocation with buybacks; further deepened 21 Dec on retention, third-party outcome studies, and balanced reinvestment + buybacks)
 - Apollo Hospitals — integrated hospital + pharmacy + digital in India (Q2 FY27 deepened 14 Nov: capacity economics, demerger, leadership capital allocation; Cloudnine fertility/maternity combination closed early Nov 2026, analysed 26 Nov; land acquisition and investor presentation announcements noted 21 Dec as continuation of internal-accrual capacity expansion)
 - Teladoc — pure virtual care post-COVID normalisation and BetterHelp pivot (Q3 2026 deepened 18 Nov: insurance ramp, leadership execution focus, stated vs revealed)
-- GoodRx (Q3 10-Q filed 24 Nov 2026 with restatements of Q1/Q2 on Pharma Direct ASC 606; material weaknesses, mix-shift progress, raised guidance; leadership on durability deepened 25 Nov; Nasdaq non-compliance notice addressed by filing)
+- GoodRx (Q3 10-Q filed 24 Nov 2026 with restatements of Q1/Q2 on Pharma Direct ASC 606; material weaknesses, mix-shift progress, raised guidance; leadership on durability deepened 25 Nov and 22 Dec)
 - Organon (Q3 2026 deepened 19 Nov: women’s health leadership as access/continuum lever, Sun Pharma acquisition dynamics, revealed strategic exit)
 - Bootstrapped or failed consumer health companies
 - Hinge Health (HNGE) — digital MSK automation platform, employer/plan distribution (Q3 2026 analysed 8 Nov; leadership on care automation and channel leverage deepened 10 Dec: HLTH/Morgan Stanley tied to high-margin FCF; further deepened 21 Dec on clinician-hour automation and free-cash-flow-per-share philosophy)
 - INVO Fertility (IVF) — micro-cap fertility clinic operator and INVOcell device; clinic-level economics, acquisition strategy, capital constraints and going concern (Q3 2026 deepened 24 Nov; GrowthOS AI patient engagement partnership for clinic network conversion/efficiency deepened 28 Nov; investor presentation 7 Dec analysed 9 Dec; share repurchase authorization 17 Dec analysed 18 Dec)
 - Maven Clinic — employer/plan-distributed virtual clinic for women/families; AI guidance (Maeve) with clinical handoffs for fertility/maternity (official 8 Dec 2026 press release on Maeve expansion + hypertension; leadership deepened 15 Dec: Ryder on AI-to-clinical interventions, keeping healthcare human)
-- Cosmos Health (COSM) — diversified vertical integrator; rapid U.S. DTC subscription ramp on proprietary brands (18 Dec 2026 e-commerce operating update analysed 19 Dec)
+- Cosmos Health (COSM) — diversified vertical integrator; rapid U.S. DTC subscription ramp on proprietary brands (18 Dec 2026 e-commerce operating update analysed 19 Dec and 23 Dec in context of Q3 going-concern)
+- Current Health — AI infrastructure for advanced therapy (CAR-T etc.) delivery beyond hospital; founder reacquisition from Best Buy, $17M raise 14 Dec 2026, 10x episode growth (analysed 23 Dec)
 
 ## Industries
 - Femtech and reproductive health
 - Digital health distribution models
 - Pharmacy distribution in emerging markets
+- Advanced therapy outpatient delivery and hospital-at-home infrastructure
 
 ## Topics
 - Doctor-led distribution vs direct-to-consumer
@@ -25,6 +27,7 @@
 - Automation of care delivery vs pure access models
 - Shared technology layers on specialized clinic networks
 - AI navigation with clinical handoffs in channel models
+- Infrastructure embedding into high-value therapy pathways
 
 ## Leadership & Management Thinking
 For every significant company, extract:
