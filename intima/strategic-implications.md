@@ -1,12 +1,15 @@
 # Strategic Implications for Intima
 
-## From research cycles (updated 2026-12-24)
+## From research cycles (updated 2026-12-25)
 
 Doctor-led and clinic-distributed models appear structurally advantaged in trust-sensitive health categories relative to pure DTC consumer platforms.
 
 Intima's approach of working through gynaecologists, urologists, sexologists and IVF centres aligns with observed success patterns in outcomes-focused networks (Progyny) and brand-trust physical systems (Apollo Hospitals).
 
-[Full prior content retained with addition of 24 Dec pulse update on Hinge Health channel automation + platform expansion and wearables women's health data interest.]
+[Full prior content retained with addition of 25 Dec pulse update on Progyny outcomes embedding as switching-cost mechanism and balanced capital allocation.]
+
+## Pulse update 2026-12-25
+Research cycle completed: no major new Tier 1 documents for core backlog companies. Deepened Progyny using existing Q3 2026 primary (revenue $341.3M +8.9% YoY, Adj. EBITDA $58.4M 17.1% margin, near-100% retention, record 1.3M new covered lives, guidance raised; substantial buybacks, no debt). Leadership (Anevski: mission on scale of problem and preventing debt; published clinical outcomes and client reporting bend the cost curve; selling-season success affirms importance amid medical inflation). Outcomes embedding creates high retention/switching costs via employer channel. Contrasts with pure consumer volatility (Hims) and pure clinic constraints (INVO). Implications for Intima: channel/specialist/clinic-embedded measurable signals remain advantaged relative to pure intermediation or pure ownership. Repository confirmed public. All research actions and consolidations conveyed for pulse dashboard.
 
 ## Pulse update 2026-12-24
 Research cycle completed: no major new Tier 1 documents for core backlog companies. Deepened Hinge Health using existing Q3 2026 primary (revenue +52% to $235M, non-GAAP OM 33%, FCF 48% margin, guidance raised) plus recent secondary on SMB channel (nearly 1M lives through Q3, higher-margin faster cycles) and GI AI build (Food Analysis/Stool Scan, +40% client base, summer 2027). Leadership (Perez: automate care delivery itself for triple aim; core MSK dominant; expand via existing channels due to co-occurrence). Industry: wearables (Oura/Whoop/Apple etc.) accelerating into fertility/pregnancy/menopause with physiological data, often via Natural Cycles regulated software. Channel-aligned automation and multi-condition leverage produce high-margin durability with lower pure-acquisition intensity. Contrasts with pure consumer volatility (Hims) and pure clinic constraints (INVO). Implications for Intima: channel/specialist/clinic-embedded measurable signals remain advantaged relative to pure intermediation or pure ownership. Repository confirmed public. All research actions and consolidations conveyed for pulse dashboard.
