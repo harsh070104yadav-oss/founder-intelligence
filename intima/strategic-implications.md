@@ -1,12 +1,15 @@
 # Strategic Implications for Intima
 
-## From research cycles (updated 2026-12-25)
+## From research cycles (updated 2026-12-26)
 
 Doctor-led and clinic-distributed models appear structurally advantaged in trust-sensitive health categories relative to pure DTC consumer platforms.
 
 Intima's approach of working through gynaecologists, urologists, sexologists and IVF centres aligns with observed success patterns in outcomes-focused networks (Progyny) and brand-trust physical systems (Apollo Hospitals).
 
-[Full prior content retained with addition of 25 Dec pulse update on Progyny outcomes embedding as switching-cost mechanism and balanced capital allocation.]
+[Full prior content retained with addition of 26 Dec pulse update on Kindbody clinic divestiture/pivot to pure FBM as case on ownership capital intensity vs channel outcomes models.]
+
+## Pulse update 2026-12-26
+Research cycle completed: no major new Tier 1 documents for core backlog companies. Deepened Kindbody (private; Tier 2 journalism + company statements: Bloomberg 17 Dec 2026, Fertility Bridge, local reporting) on clinic divestitures and pivot to pure fertility benefits management. Once ~$1.8B valuation with >30 clinics (founded by Gina Bartasi, also Progyny founder); most clinics transferred to established providers, select markets orderly wind-down amid capital intensity and leadership transitions (Bartasi end-2024; Stern mid-2025 to Oct 2026). Patient continuity disruptions noted. Contrasts with Progyny outcomes embedding (high retention, no ownership) and INVO practice-level positivity with constraints. Implications for Intima: channel/specialist/clinic-embedded measurable signals remain advantaged relative to pure ownership intensity or pure consumer. Repository confirmed public. All research actions and consolidations conveyed for pulse dashboard.
 
 ## Pulse update 2026-12-25
 Research cycle completed: no major new Tier 1 documents for core backlog companies. Deepened Progyny using existing Q3 2026 primary (revenue $341.3M +8.9% YoY, Adj. EBITDA $58.4M 17.1% margin, near-100% retention, record 1.3M new covered lives, guidance raised; substantial buybacks, no debt). Leadership (Anevski: mission on scale of problem and preventing debt; published clinical outcomes and client reporting bend the cost curve; selling-season success affirms importance amid medical inflation). Outcomes embedding creates high retention/switching costs via employer channel. Contrasts with pure consumer volatility (Hims) and pure clinic constraints (INVO). Implications for Intima: channel/specialist/clinic-embedded measurable signals remain advantaged relative to pure intermediation or pure ownership. Repository confirmed public. All research actions and consolidations conveyed for pulse dashboard.
