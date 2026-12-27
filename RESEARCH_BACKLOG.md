@@ -48,3 +48,6 @@ Key sources: shareholder letters, earnings call commentary, investor presentatio
 - Always begin with primary issued documents (filings, annual reports, official IR), including management commentary.
 - Supplement with transcripts, founder interviews, and reputable analysis to understand how leaders think and see the future.
 - Use X and other public sentiment only for themes and hypotheses (clearly labelled as unverified).
+
+## Recent additions (2026-12-27)
+- Oura + Counsel Health — wearable biometrics + AI-native virtual primary care (acquisition closed 11 Dec 2026, $625M cash); closed-loop insight-to-action model for engagement/retention/LTV; dual consumer + enterprise. Analysed 27 Dec from official announcements.
