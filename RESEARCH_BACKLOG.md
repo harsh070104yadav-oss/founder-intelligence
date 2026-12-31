@@ -8,7 +8,7 @@
 - GoodRx (Q3 10-Q filed 24 Nov 2026 with restatements of Q1/Q2 on Pharma Direct ASC 606; material weaknesses, mix-shift progress, raised guidance; leadership on durability deepened 25 Nov and 22 Dec)
 - Organon (Q3 2026 deepened 19 Nov: women’s health leadership as access/continuum lever, Sun Pharma acquisition dynamics, revealed strategic exit)
 - Bootstrapped or failed consumer health companies
-- Hinge Health (HNGE) — digital MSK automation platform, employer/plan distribution (Q3 2026 analysed 8 Nov; leadership on care automation and channel leverage deepened 10 Dec: HLTH/Morgan Stanley tied to high-margin FCF; further deepened 21 Dec on clinician-hour automation and free-cash-flow-per-share philosophy)
+- Hinge Health (HNGE) — digital MSK automation platform, employer/plan distribution (Q3 2026 analysed 8 Nov; leadership on care automation and channel leverage deepened 10 Dec: HLTH/Morgan Stanley tied to high-margin FCF; further deepened 21 Dec on clinician-hour automation and free-cash-flow-per-share philosophy; further synthesis 31 Dec on Q3 automation mechanics, triple aim, Cylinder acquisition, and FCF capital allocation)
 - INVO Fertility (IVF) — micro-cap fertility clinic operator and INVOcell device; clinic-level economics, acquisition strategy, capital constraints and going concern (Q3 2026 deepened 24 Nov; GrowthOS AI patient engagement partnership for clinic network conversion/efficiency deepened 28 Nov; investor presentation 7 Dec analysed 9 Dec; share repurchase authorization 17 Dec analysed 18 Dec; further synthesis 30 Dec on capital allocation signal amid constraints)
 - Maven Clinic — employer/plan-distributed virtual clinic for women/families; AI guidance (Maeve) with clinical handoffs for fertility/maternity (official 8 Dec 2026 press release on Maeve expansion + hypertension; leadership deepened 15 Dec: Ryder on AI-to-clinical interventions, keeping healthcare human)
 - Cosmos Health (COSM) — diversified vertical integrator; rapid U.S. DTC subscription ramp on proprietary brands (18 Dec 2026 e-commerce operating update analysed 19 Dec and 23 Dec in context of Q3 going-concern; further 18 Dec PR on $5.31M Oct-Dec sales, 76% subscriptions noted 29 Dec)
@@ -52,5 +52,5 @@ Key sources: shareholder letters, earnings call commentary, investor presentatio
 - Supplement with transcripts, founder interviews, and reputable analysis to understand how leaders think and see the future.
 - Use X and other public sentiment only for themes and hypotheses (clearly labelled as unverified).
 
-## Recent additions (2026-12-30)
-- INVO Fertility — further synthesis of clinic-level positive economics vs consolidated capital constraints and optional $500k buyback authorization (17 Dec 2026 8-K) as capital allocation signal. Contrasts with Kindbody pure ownership unwind.
+## Recent additions (2026-12-31)
+- Hinge Health — further synthesis of Q3 2026 automation of care delivery (triple aim via technology platform), high FCF conversion, Cylinder Health acquisition for GI, and capital allocation from FCF. Contrasts pure ownership intensity.
