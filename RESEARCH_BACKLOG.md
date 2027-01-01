@@ -13,7 +13,7 @@
 - Maven Clinic — employer/plan-distributed virtual clinic for women/families; AI guidance (Maeve) with clinical handoffs for fertility/maternity (official 8 Dec 2026 press release on Maeve expansion + hypertension; leadership deepened 15 Dec: Ryder on AI-to-clinical interventions, keeping healthcare human)
 - Cosmos Health (COSM) — diversified vertical integrator; rapid U.S. DTC subscription ramp on proprietary brands (18 Dec 2026 e-commerce operating update analysed 19 Dec and 23 Dec in context of Q3 going-concern; further 18 Dec PR on $5.31M Oct-Dec sales, 76% subscriptions noted 29 Dec)
 - Current Health — AI infrastructure for advanced therapy (CAR-T etc.) delivery beyond hospital; founder reacquisition from Best Buy, $17M raise 14 Dec 2026, 10x episode growth (analysed 23 Dec)
-- Kindbody — fertility vertical integration attempt (clinics + benefits); pure ownership intensity unwound Dec 2026 via full clinic divestiture and pivot to pure Fertility Benefits Management (analysed 29 Dec as failure case contrasting Progyny channel model)
+- Kindbody — fertility vertical integration attempt (clinics + benefits); pure ownership intensity unwound Dec 2026 via full clinic divestiture and pivot to pure Fertility Benefits Management (analysed 29 Dec as failure case contrasting Progyny channel model; further deepened 1 Jan 2027 on ownership intensity limits, patient continuity risks, and revealed pivot to pure FBM)
 
 ## Industries
 - Femtech and reproductive health
@@ -46,11 +46,13 @@ Key sources: shareholder letters, earnings call commentary, investor presentatio
 - Companies that scaled too fast in telehealth (Teladoc as ongoing case)
 - Failed marketplaces in healthcare
 - Pure clinic ownership intensity in fertility (Kindbody 2026 divestiture; INVO ongoing constraints)
+- Fertility financing layer stress (Future Family Chapter 11, Dec 2026)
 
 ## Source Process (updated)
 - Always begin with primary issued documents (filings, annual reports, official IR), including management commentary.
 - Supplement with transcripts, founder interviews, and reputable analysis to understand how leaders think and see the future.
 - Use X and other public sentiment only for themes and hypotheses (clearly labelled as unverified).
 
-## Recent additions (2026-12-31)
-- Hinge Health — further synthesis of Q3 2026 automation of care delivery (triple aim via technology platform), high FCF conversion, Cylinder Health acquisition for GI, and capital allocation from FCF. Contrasts pure ownership intensity.
+## Recent additions (2027-01-01)
+- Kindbody — further deepening of pure clinic ownership intensity unwind (full divestiture/wind-down, pivot to pure FBM), patient continuity and storage risks, leadership revealed strategy shift. Contrasts Progyny channel and Hinge automation models.
+- Future Family — Chapter 11 bankruptcy (28 Dec 2026) as fertility financing stress case (rates, regulation, VC selectivity).
