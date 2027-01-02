@@ -2,7 +2,7 @@
 
 ## Priority Companies
 - Hims & Hers (HIMS) — consumer health platform, subscription, international expansion (Lilly partnership analysed 9 Nov; Q3 results after close 9 Nov; leadership on customer relationship deepened 22 Nov, 4 Dec, and 11 Dec: multiplier model, deliberate pacing, sequential subscriber dip, margin mix, explicit trade of near-term growth for multi-year positioning; 18 Dec 2026 Glemway® access announcement analysed 19 Dec)
-- Progyny (PGNY) — fertility benefits, employer distribution, outcomes-based (Q3 2026 analysed 5 Nov; leadership and model deepened 17 Nov, 3 Dec, and 6 Dec: outcomes embedding, published results, cost-curve bending, capital allocation with buybacks; further deepened 21 Dec on retention, third-party outcome studies, and balanced reinvestment + buybacks)
+- Progyny (PGNY) — fertility benefits, employer distribution, outcomes-based (Q3 2026 analysed 5 Nov; leadership and model deepened 17 Nov, 3 Dec, and 6 Dec: outcomes embedding, published results, cost-curve bending, capital allocation with buybacks; further deepened 21 Dec on retention, third-party outcome studies, and balanced reinvestment + buybacks; further deepened 2 Jan 2027 on Q3 channel efficiency: ~5.3% S&M intensity, near-100% retention, record 1.3M lives)
 - Apollo Hospitals — integrated hospital + pharmacy + digital in India (Q2 FY27 deepened 14 Nov: capacity economics, demerger, leadership capital allocation; Cloudnine fertility/maternity combination closed early Nov 2026, analysed 26 Nov; land acquisition and investor presentation announcements noted 21 Dec as continuation of internal-accrual capacity expansion)
 - Teladoc — pure virtual care post-COVID normalisation and BetterHelp pivot (Q3 2026 deepened 18 Nov: insurance ramp, leadership execution focus, stated vs revealed)
 - GoodRx (Q3 10-Q filed 24 Nov 2026 with restatements of Q1/Q2 on Pharma Direct ASC 606; material weaknesses, mix-shift progress, raised guidance; leadership on durability deepened 25 Nov and 22 Dec)
@@ -53,6 +53,5 @@ Key sources: shareholder letters, earnings call commentary, investor presentatio
 - Supplement with transcripts, founder interviews, and reputable analysis to understand how leaders think and see the future.
 - Use X and other public sentiment only for themes and hypotheses (clearly labelled as unverified).
 
-## Recent additions (2027-01-01)
-- Kindbody — further deepening of pure clinic ownership intensity unwind (full divestiture/wind-down, pivot to pure FBM), patient continuity and storage risks, leadership revealed strategy shift. Contrasts Progyny channel and Hinge automation models.
-- Future Family — Chapter 11 bankruptcy (28 Dec 2026) as fertility financing stress case (rates, regulation, VC selectivity).
+## Recent additions (2027-01-02)
+- Progyny — further deepening of Q3 2026 channel efficiency (~5.3% S&M intensity), near-100% retention, and record selling-season lives as evidence of outcomes-driven employer-channel durability. Contrasts pure consumer acquisition intensity and pure clinic ownership.
